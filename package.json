@@ -1,0 +1,7 @@
+{
+  "name": "farketmez-etkinlik-akisi",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "build": "node build-feed.mjs" }
+}
